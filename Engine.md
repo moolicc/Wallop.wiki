@@ -7,11 +7,78 @@ TODO
 TODO
 
 # Commands
+## graphics ...
+
+This command has the following arguments:
+
+### --win-width
+*Optional*
+
+Specifies the width of the underlying window.
+
+*Defaults to `540`*
+
+
+***
+### --win-height
+*Optional*
+
+Specifies the height of the underlying window.
+
+*Defaults to `960`*
+
+
+***
+### --win-border
+*Optional*
+
+Specifies the border style of the underlying window.
+Note that this argument is virtually ignored if overlay is disabled.
+
+Valid options are:
+* Resizable
+* Fixed
+* Hidden
+
+*Defaults to `Resizable`*
+
+
+***
+### --overlay
+*Optional*
+
+Specifies whether or not to perform the wallpaper overlay.
+If false, a window is created and the Engine operates out of that window.
+
+*Defaults to `true`*
+
+
+***
+### --refresh-rate
+*Optional*
+
+Specifies the graphical refresh rate.
+
+*Defaults to `60.0`*
+
+
+***
+### --vysnc
+*Optional*
+
+Specifies if vsync should be enabled or disabled.
+
+*Defaults to `true`*
+
+
+
+
 ## scene ...
 
-This command has the following optional arguments:
+This command has the following arguments:
 
 ### --default-scene
+*Optional*
 
 Specifies the name of the default, empty scene. \
 This is the scene that gets initially shown, assuming no other scene is yet loaded.
@@ -21,6 +88,7 @@ This is the scene that gets initially shown, assuming no other scene is yet load
 
 ***
 ### --thread-policy-draw
+*Optional*
 
 Specifies the threading policy for the rendering loop.
 Valid options are:
@@ -35,6 +103,7 @@ MultiThread renders each extension in parallel.
 
 ***
 ### --pkg-dir
+*Optional*
 
 Specifies the directory from which the engine will search for packages.
 
@@ -43,10 +112,11 @@ Specifies the directory from which the engine will search for packages.
 
 ***
 ### --preload
+*Optional*
 
 Specifies a list of scene configuration files to pre-load into the scene store (cache)
 
-*Defaults to an empty list.*
+*Defaults to `empty list`.*
 
 
 ***
@@ -55,11 +125,12 @@ Specifies a list of scene configuration files to pre-load into the scene store (
 Specifies the currently active scene. \
 If the value supplied differs from the currently active scene, switches to the specified scene.
 
-*Defaults the name of the default scene.*
+*Defaults to the name of the default scene.*
 
 
 ***
 ### --thread-policy-update
+*Optional*
 
 Specifies the threading policy for the update loop.
 Valid options are:
@@ -78,19 +149,16 @@ MultiThread updates each extension in parallel.
 
 This command controls the creation of scenes and resources within scenes.
 
-The command has the following **required** arguments:
+The command has the following arguments:
 
 ### --name
+**Required**
 
 Specifies the name of the new scene.
 
 
-***
-The command has the following ***optional*** arguments:
-***
-
-
 ### --clone
+*Optional*
 
 Bases a new scene on the scene with the specified name or configuration path.
 
@@ -103,20 +171,17 @@ Bases a new scene on the scene with the specified name or configuration path.
 
 This command imports a scene from a scene configuration.
 
-The command has the following **required** arguments.
+The command has the following arguments.
 
 
 ### --location
+**Required**
 
 Specifies the scene configuration file to import.
 
 
-***
-The command has the following **optional** arguments.
-***
-
-
 ### --name
+*Optional*
 
 Specifies the name of the imported scene.
 
@@ -129,19 +194,16 @@ Specifies the name of the imported scene.
 
 This command exports the scene to the specified configuration file.
 
-The command has the following **required** arguments.
+The command has the following arguments.
 
 ### --location
+**Required**
 
 Specified the location to export the scene configuration to.
 
 
-***
-The command has the following **optional** arguments.
-***
-
-
 ### --name
+*Optional*
 
 Specifies the name to export the scene with.
 
@@ -160,19 +222,16 @@ This command reloads the current scene and all resources contained therein.
 
 This command reloads a module and all actors created from that module.
 
-This command has the following **required** arguments.
+This command has the following arguments.
 
 ### --moduleid
+**Required**
 
 The ID of the module to reload.
 
 
-***
-The command has the following **optional** arguments.
-***
-
-
 ### --keep-state
+*Optional*
 
 Specifies whether or not to retain the state of any actors using the specified module.
 
