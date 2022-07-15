@@ -6,7 +6,20 @@ TODO
 
 TODO
 
+# Configuration
+
+TODO
+
 # Commands
+
+The engine supports multiple commands that may be passed along the command-line.
+If the engine is launched with commands, then the commands take precedence over any configuration files loaded.
+
+If an instance of the Engine is already running, an attempt to launch an additional instance will instead forward the command-line to the
+existing instance.
+*Note that this behavior will likely change, as in the future we'll support multiple engine instances at once.*
+
+
 ## graphics ...
 
 This command has the following arguments:
