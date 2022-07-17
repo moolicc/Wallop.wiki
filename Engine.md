@@ -135,6 +135,7 @@ Specifies a list of scene configuration files to pre-load into the scene store (
 
 ***
 ### --active-scene
+*Optional*
 
 Specifies the currently active scene. \
 If the value supplied differs from the currently active scene, switches to the specified scene.
