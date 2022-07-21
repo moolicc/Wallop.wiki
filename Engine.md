@@ -108,6 +108,8 @@ Specifies the threading policy for the rendering loop.
 Valid options are:
 * SingleThread
 * MultiThread
+* Progressive
+* MultiThreadProgressive
 
 SingleThread sequentially renders each extension. \
 MultiThread renders each extension in parallel.
@@ -151,6 +153,8 @@ Specifies the threading policy for the update loop.
 Valid options are:
 * SingleThread
 * MultiThread
+* Progressive
+* MultiThreadProgressive
 
 SingleThread sequentially updates each extension. \
 MultiThread updates each extension in parallel.
