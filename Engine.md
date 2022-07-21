@@ -112,7 +112,8 @@ Valid options are:
 * MultiThreadProgressive
 
 SingleThread sequentially renders each extension. \
-MultiThread renders each extension in parallel.
+MultiThread renders each extension in parallel. \
+Progressive renders extensions in a rotating manner.
 
 *Defaults to `SingleThread`*
 
@@ -157,7 +158,8 @@ Valid options are:
 * MultiThreadProgressive
 
 SingleThread sequentially updates each extension. \
-MultiThread updates each extension in parallel.
+MultiThread updates each extension in parallel. \
+Progressive updates extensions in a rotating manner.
 
 *Defaults to `SingleThread`*
 
