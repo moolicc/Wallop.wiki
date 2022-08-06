@@ -10,6 +10,12 @@ TODO
 
 TODO
 
+# Directives
+
+The engine currently supports two directives.
+`[my-name:name]` and `[send-to:name]`. Through the usage of these two directives, it's possible to run multiple instances of the Engine at once.
+Each engine just requires a unique name.
+
 # Commands
 
 The engine supports multiple commands that may be passed along the command-line.
